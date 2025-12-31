@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Mortalis | Digital Magazine</title>
+    <!-- Use Tailwind for reliable rendering in the previewer -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;1,700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        html { scroll-behavior: smooth; }
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #050505;
+            color: #e5e5e5;
+        }
+        h1, h2, h3, .serif { font-family: 'Playfair Display', serif; }
+        
+        /* Custom Glassmorphism Nav */
+        .glass-nav {
+            background: rgba(15, 15, 15, 0.7);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .image-box {
+            background: linear-gradient(45deg, #111, #1a1a1a);
+            border: 1px solid #222;
+        }
+    </style>
+</head>
+<body class="antialiased">
+
+    <!-- COMPACT FLOATING HEADER -->
+    <header class="fixed top-6 left-0 w-full z-50 px-4">
+        <div class="max-w-xl mx-auto glass-nav rounded-full px-6 py-3 flex justify-between items-center shadow-2xl">
+            <a href="#" class="serif italic font-bold text-xl tracking-tighter text-white">The Mortalis</a>
+            <nav class="flex gap-6">
+                <a href="#featured" class="text-[10px] uppercase tracking-[0.2em] font-bold hover:text-white text-zinc-400 transition-colors">Featured</a>
+                <a href="#about" class="text-[10px] uppercase tracking-[0.2em] font-bold hover:text-white text-zinc-400 transition-colors">About</a>
+                <a href="#join" class="text-[10px] uppercase tracking-[0.2em] font-bold hover:text-white text-zinc-400 transition-colors">Join</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="pt-32 px-6">
+        
+        <!-- HERO AREA -->
+        <section class="max-w-4xl mx-auto text-center mb-32">
+            <p class="text-[10px] uppercase tracking-[0.5em] text-zinc-500 mb-4">Volume IV — Edition 2024</p>
+            <h1 class="text-5xl md:text-8xl font-bold leading-none tracking-tighter text-white mb-8">
+                BEYOND THE <br> <span class="italic">STILLNESS.</span>
+            </h1>
+            <div class="w-12 h-px bg-white mx-auto"></div>
+        </section>
+
+        <!-- FEATURED SECTION -->
+        <section id="featured" class="max-w-6xl mx-auto mb-40">
+            <div class="flex items-center gap-4 mb-12">
+                <h2 class="serif italic text-3xl">Featured</h2>
+                <div class="h-px bg-zinc-800 flex-grow"></div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+                <div class="group cursor-pointer">
+                    <div class="image-box aspect-[16/10] mb-6 overflow-hidden">
+                        <div class="w-full h-full flex items-center justify-center text-zinc-700 uppercase tracking-widest text-xs group-hover:scale-105 transition-transform duration-700">Visual Essay</div>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-3 italic">The Architecture of Silence</h3>
+                    <p class="text-zinc-400 text-sm leading-relaxed">Finding sanctuary in the minimalist design of Northern Europe's quietest landscapes.</p>
+                </div>
+
+                <div class="group cursor-pointer">
+                    <div class="image-box aspect-[16/10] mb-6 overflow-hidden">
+                        <div class="w-full h-full flex items-center justify-center text-zinc-700 uppercase tracking-widest text-xs group-hover:scale-105 transition-transform duration-700">Philosophy</div>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-3 italic">Digital Asceticism</h3>
+                    <p class="text-zinc-400 text-sm leading-relaxed">A deep dive into why modern thinkers are choosing to disconnect to find their voice.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ABOUT SECTION -->
+        <section id="about" class="max-w-4xl mx-auto mb-40 text-center">
+            <h2 class="serif italic text-4xl mb-8">Our Philosophy</h2>
+            <p class="text-xl md:text-2xl text-zinc-300 leading-relaxed font-light mb-8 italic">
+                "In a world moving too fast, we provide a place to stop, look, and think."
+            </p>
+            <p class="text-zinc-500 max-w-2xl mx-auto leading-relaxed">
+                The Mortalis is a digital anthology dedicated to slow-culture. We curate stories that don't expire with the news cycle—focusing on art, metaphysics, and the human condition. Founded in 2024 for those who seek depth over noise.
+            </p>
+        </section>
+
+        <!-- JOIN SECTION -->
+        <section id="join" class="max-w-4xl mx-auto mb-40">
+            <div class="bg-zinc-900/50 border border-zinc-800 rounded-3xl p-12 text-center">
+                <h2 class="serif italic text-4xl text-white mb-4">Join the Circle</h2>
+                <p class="text-zinc-400 mb-10">Receive a monthly curated list of essays and visual galleries.</p>
+                
+                <form class="max-w-md mx-auto flex flex-col md:flex-row gap-4" onsubmit="event.preventDefault(); this.innerHTML='<div class=\'text-zinc-400 italic py-2 w-full\'>Welcome to the anthology.</div>'">
+                    <input type="email" placeholder="Email Address" required class="flex-grow bg-black border border-zinc-800 rounded-full px-6 py-3 text-sm focus:outline-none focus:border-white transition-colors">
+                    <button type="submit" class="bg-white text-black text-xs font-bold uppercase tracking-widest px-8 py-3 rounded-full hover:bg-zinc-200 transition-colors">Submit</button>
+                </form>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="py-12 border-t border-zinc-900 text-center">
+        <p class="text-[10px] uppercase tracking-[0.5em] text-zinc-600">&copy; 2024 The Mortalis Anthology</p>
+    </footer>
+
+</body>
+</html>
